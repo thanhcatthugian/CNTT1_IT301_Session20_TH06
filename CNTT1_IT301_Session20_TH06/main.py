@@ -21,7 +21,7 @@ def main():
     while True:
         show_menu()
         try:
-            decision = int(input("Nhap lua chon: "))
+            decision = int(input("Chọn chức năng (1-6): "))
             match decision:
                 case 1:
                     for i in range(len(tracker.codes)):
